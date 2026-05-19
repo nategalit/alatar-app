@@ -1,0 +1,28 @@
+# deps
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Electron build output
+dist/
+
+# DB
+*.db
+*.db-shm
+*.db-wal
+
+# Prisma generated client
+src/generated/
+
+# env
+.env
+.env.local
+.env.production.local
+.env.development.local
+
+# misc
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
